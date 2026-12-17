@@ -1,0 +1,5 @@
+.oh-quickwatch ul { list-style: none; margin: 0; padding: 0; text-align: left; }
+.oh-quickwatch li { color: #fff; margin: 3px 0; }
+.oh-quickwatch li .fa { color: #ffb347; }
+.oh-quickwatch .oh-qw-ok { color: #777; }
+.oh-quickwatch .oh-qw-offline { color: #f66; }

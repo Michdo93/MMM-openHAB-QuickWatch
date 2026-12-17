@@ -1,0 +1,32 @@
+{
+  "name": "MMM-openHAB-QuickWatch",
+  "version": "1.0.0",
+  "description": "MagicMirror² module: shows only what needs attention in openHAB 5 – open windows, running devices, limits",
+  "main": "MMM-openHAB-QuickWatch.js",
+  "author": "Michael Christian Dörflinger <michaeldoerflinger93@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/Michdo93/MMM-openHAB-QuickWatch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Michdo93/MMM-openHAB-QuickWatch.git"
+  },
+  "funding": "https://buymeacoffee.com/Michdo93",
+  "keywords": [
+    "magicmirror",
+    "magicmirror2",
+    "MMM",
+    "openhab",
+    "openhab5",
+    "smarthome",
+    "smart-mirror"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodejs-openhab-rest-client": "^3.0.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
